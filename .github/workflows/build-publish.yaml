@@ -3,7 +3,7 @@ name: Create and publish Docker Images
 on:
   push:
     branches:
-      - master
+      - main
 
 env:
   REGISTRY: ghcr.io
